@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+renderer/dist/
+dist-build/
+
+# Tor binary files (users must provide their own)
+tor/bin/linux/tor
+tor/bin/macos/tor
+tor/bin/windows/tor.exe
+
+# GeoIP files (bundled with Tor Expert Bundle)
+tor/bin/geoip/geoip
+tor/bin/geoip/geoip6
+
+# Tor runtime data
+tor/data/
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# API keys — never commit these
+# Set via: set WEBSHARE_API_KEY=your_key (Windows)
+#           export WEBSHARE_API_KEY=your_key (Linux/macOS)
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp
+tmp/
+temp/
+*.tmp
